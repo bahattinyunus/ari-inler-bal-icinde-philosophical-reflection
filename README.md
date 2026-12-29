@@ -1,8 +1,5 @@
 # 🍯 `ari-inler-bal-icinde`
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 [![CI Test & Doğrulama](https://github.com/bahattinyunus/ari-inler-bal-icinde/actions/workflows/ci.yml/badge.svg)](https://github.com/bahattinyunus/ari-inler-bal-icinde/actions)
 [![Python Version](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12-blue)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg)](LICENSE)
